@@ -1,10 +1,10 @@
 // ===== Lógica de la página de Detalle =====
 document.addEventListener('DOMContentLoaded', async () => {
   AUTH.requireAuth();
-  const session = AUTH.getSession();
-  if (session) {
-    document.getElementById('avatarInitial').textContent = session.name.charAt(0).toUpperCase();
-    document.getElementById('userNameLabel').textContent = session.name;
+  const user = AUTH.getCurrentUser();
+  if (user) {
+    paintAvatar(document.getElementById('avatarInitial'), user);
+    document.getElementById('userNameLabel').textContent = user.name;
   }
   initNavbarScroll();
   initUserMenu();

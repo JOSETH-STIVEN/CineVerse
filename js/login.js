@@ -5,6 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
     return;
   }
 
+  initPasswordToggles();
+
   const emailFromLanding = getQueryParam('email');
   const loginForm = document.getElementById('loginForm');
   const registerForm = document.getElementById('registerForm');

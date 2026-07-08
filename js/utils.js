@@ -154,3 +154,26 @@ function closeTrailerModal() {
   const body = document.getElementById('trailerModalBody');
   if (body) body.innerHTML = '';
 }
+
+// Activa el botón "ojo" de cualquier campo de contraseña marcado con .toggle-password.
+function initPasswordToggles(scope = document) {
+  scope.querySelectorAll('.toggle-password').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const input = document.getElementById(btn.dataset.target);
+      if (!input) return;
+      const showing = input.type === 'text';
+      input.type = showing ? 'password' : 'text';
+      btn.innerHTML = showing ? '<i class="fa-solid fa-eye"></i>' : '<i class="fa-solid fa-eye-slash"></i>';
+    });
+  });
+}
+
+// Pinta la foto de perfil del usuario en cualquier contenedor (navbar, página de perfil, etc.).
+function paintAvatar(el, user) {
+  if (!el) return;
+  if (user && user.photo) {
+    el.innerHTML = `<img src="${user.photo}" alt="${user.name}">`;
+  } else {
+    el.textContent = user ? user.name.charAt(0).toUpperCase() : 'U';
+  }
+}
