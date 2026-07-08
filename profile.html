@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi cuenta — CineVerse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/login.css">
+<link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+
+<div class="page-loader" id="pageLoader"><div class="spinner"></div></div>
+
+<nav class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <div class="navbar-left">
+      <a href="home.html" class="logo">CINEVERSE</a>
+      <a href="home.html" style="color:#fff;font-size:0.9rem;display:flex;align-items:center;gap:0.4rem;">
+        <i class="fa-solid fa-arrow-left"></i> Volver al inicio
+      </a>
+    </div>
+    <div class="navbar-right">
+      <div class="user-menu" id="userMenu">
+        <button class="avatar-btn" id="avatarBtn">
+          <div class="avatar" id="avatarInitial">U</div>
+          <i class="fa-solid fa-caret-down"></i>
+        </button>
+        <div class="dropdown">
+          <span id="userNameLabel" style="display:block;padding:0.4rem 0.7rem;color:#b3b3b3;font-size:0.85rem;"></span>
+          <a href="profile.html" class="active"><i class="fa-solid fa-user-pen"></i> Mi perfil</a>
+          <button id="logoutBtn"><i class="fa-solid fa-arrow-right-from-bracket"></i> Cerrar sesión</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="profile-main">
+  <div class="container profile-container">
+    <h1 class="profile-title">Mi cuenta</h1>
+
+    <section class="profile-card">
+      <div class="profile-photo-wrap">
+        <div class="profile-photo" id="profilePhoto">U</div>
+        <div class="profile-photo-actions">
+          <button type="button" class="btn btn-secondary" id="changePhotoBtn"><i class="fa-solid fa-camera"></i> Cambiar foto</button>
+          <button type="button" class="btn btn-outline" id="removePhotoBtn"><i class="fa-solid fa-trash"></i> Quitar foto</button>
+        </div>
+        <input type="file" id="photoInput" accept="image/*" hidden>
+      </div>
+
+      <form class="auth-form" id="profileInfoForm">
+        <div class="form-group">
+          <label class="field-label" for="profileName">Nombre</label>
+          <input type="text" id="profileName" required minlength="2">
+        </div>
+        <div class="form-group">
+          <label class="field-label" for="profileEmail">Correo electrónico</label>
+          <input type="email" id="profileEmail" disabled>
+        </div>
+        <p class="auth-error" id="profileInfoError"></p>
+        <p class="profile-success" id="profileInfoSuccess"></p>
+        <button type="submit" class="btn btn-primary auth-submit">Guardar cambios</button>
+      </form>
+    </section>
+
+    <section class="profile-card">
+      <h2 class="profile-section-title">Cambiar contraseña</h2>
+      <form class="auth-form" id="passwordForm">
+        <div class="form-group">
+          <div class="password-field">
+            <input type="password" id="currentPassword" placeholder="Contraseña actual" required>
+            <button type="button" class="toggle-password" data-target="currentPassword" tabindex="-1"><i class="fa-solid fa-eye"></i></button>
+          </div>
+        </div>
+        <div class="form-group">
+          <div class="password-field">
+            <input type="password" id="newPassword" placeholder="Nueva contraseña (mín. 4 caracteres)" required minlength="4">
+            <button type="button" class="toggle-password" data-target="newPassword" tabindex="-1"><i class="fa-solid fa-eye"></i></button>
+          </div>
+        </div>
+        <div class="form-group">
+          <div class="password-field">
+            <input type="password" id="confirmPassword" placeholder="Confirmar nueva contraseña" required minlength="4">
+            <button type="button" class="toggle-password" data-target="confirmPassword" tabindex="-1"><i class="fa-solid fa-eye"></i></button>
+          </div>
+        </div>
+        <p class="auth-error" id="passwordError"></p>
+        <p class="profile-success" id="passwordSuccess"></p>
+        <button type="submit" class="btn btn-primary auth-submit">Actualizar contraseña</button>
+      </form>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-bottom">CineVerse — Proyecto inspirado en plataformas de streaming, con fines educativos. No afiliado a Netflix. Datos de películas y series proporcionados por TMDB.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/profile.js"></script>
+</body>
+</html>
