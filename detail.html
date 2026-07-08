@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CineVerse — Detalle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/detail.css">
+</head>
+<body>
+
+<div class="page-loader" id="pageLoader"><div class="spinner"></div></div>
+
+<nav class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <div class="navbar-left">
+      <a href="home.html" class="logo">CINEVERSE</a>
+      <a href="home.html" style="color:#fff;font-size:0.9rem;display:flex;align-items:center;gap:0.4rem;">
+        <i class="fa-solid fa-arrow-left"></i> Volver al inicio
+      </a>
+    </div>
+    <div class="navbar-right">
+      <div class="user-menu" id="userMenu">
+        <button class="avatar-btn" id="avatarBtn">
+          <div class="avatar" id="avatarInitial">U</div>
+          <i class="fa-solid fa-caret-down"></i>
+        </button>
+        <div class="dropdown">
+          <span id="userNameLabel" style="display:block;padding:0.4rem 0.7rem;color:#b3b3b3;font-size:0.85rem;"></span>
+          <button id="logoutBtn"><i class="fa-solid fa-arrow-right-from-bracket"></i> Cerrar sesión</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="detail-hero" id="detailHero">
+  <div class="detail-inner">
+    <img class="detail-poster" id="detailPoster" src="assets/img/no-poster.svg" alt="">
+    <div class="detail-info">
+      <h1 id="detailTitle">Cargando...</h1>
+      <p class="detail-tagline" id="detailTagline"></p>
+      <div class="detail-meta">
+        <span class="rating" id="detailRating"></span>
+        <span id="detailYear"></span>
+        <span id="detailRuntime"></span>
+      </div>
+      <div class="genre-pills" id="detailGenres"></div>
+      <p class="detail-overview" id="detailOverview"></p>
+      <div class="detail-actions">
+        <button class="btn btn-light" id="playTrailerBtn"><i class="fa-solid fa-play"></i> Reproducir tráiler</button>
+        <button class="btn btn-secondary" id="favToggleBtn"><i class="fa-solid fa-plus"></i> Mi Lista</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="detail-body">
+  <section class="cast-section">
+    <h2>Reparto principal</h2>
+    <div class="cast-row" id="castRow"></div>
+  </section>
+
+  <section class="similar-section">
+    <h2>Títulos similares</h2>
+    <div class="swiper swiper-row" id="similarSwiper">
+      <div class="swiper-wrapper" id="similarWrapper"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </section>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-bottom">CineVerse — Proyecto inspirado en plataformas de streaming, con fines educativos. No afiliado a Netflix. Datos de películas y series proporcionados por TMDB.</p>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="trailerModal">
+  <button class="modal-close" onclick="closeTrailerModal()">&times;</button>
+  <div class="modal-video" id="trailerModalBody"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/favorites.js"></script>
+<script src="js/detail.js"></script>
+</body>
+</html>

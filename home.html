@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CineVerse — Inicio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+<div class="page-loader" id="pageLoader"><div class="spinner"></div></div>
+
+<nav class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <div class="navbar-left">
+      <a href="home.html" class="logo">CINEVERSE</a>
+      <ul class="nav-links">
+        <li><a href="#" id="navInicio" class="active">Inicio</a></li>
+        <li><a href="#" id="navPeliculas">Películas</a></li>
+        <li><a href="#" id="navSeries">Series</a></li>
+        <li><a href="#" id="navMiLista">Mi Lista</a></li>
+      </ul>
+    </div>
+    <div class="navbar-right">
+      <div class="search-box" id="searchBox">
+        <button id="searchToggle"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <input type="text" id="searchInput" placeholder="Títulos, personas...">
+      </div>
+      <div class="user-menu" id="userMenu">
+        <button class="avatar-btn" id="avatarBtn">
+          <div class="avatar" id="avatarInitial">U</div>
+          <i class="fa-solid fa-caret-down"></i>
+        </button>
+        <div class="dropdown">
+          <span id="userNameLabel" style="display:block;padding:0.4rem 0.7rem;color:#b3b3b3;font-size:0.85rem;"></span>
+          <button id="logoutBtn"><i class="fa-solid fa-arrow-right-from-bracket"></i> Cerrar sesión</button>
+        </div>
+      </div>
+      <button class="hamburger" id="hamburgerBtn"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</nav>
+
+<section class="hero-dynamic" id="heroDynamic"></section>
+
+<main class="main-content">
+  <div id="apiWarning"></div>
+
+  <div id="rowsContainer"></div>
+
+  <section class="explore-section" id="exploreSection">
+    <div class="explore-header">
+      <h2>Explorar catálogo</h2>
+      <div class="filters-bar">
+        <select id="filterType">
+          <option value="movie">Películas</option>
+          <option value="tv">Series</option>
+        </select>
+        <select id="filterGenre"></select>
+        <select id="filterSort">
+          <option value="popularity.desc">Más populares</option>
+          <option value="vote_average.desc">Mejor valoradas</option>
+          <option value="primary_release_date.desc">Más recientes</option>
+        </select>
+      </div>
+    </div>
+    <div class="results-grid" id="exploreGrid"></div>
+    <div class="load-more-wrap"><button class="btn btn-outline" id="loadMoreBtn">Cargar más</button></div>
+  </section>
+
+  <section id="searchResultsSection" class="section-hidden">
+    <h2>Resultados de búsqueda</h2>
+    <div class="search-grid" id="searchGrid"></div>
+  </section>
+
+  <section id="favoritesSection">
+    <h2><i class="fa-solid fa-heart"></i> Mi Lista</h2>
+    <div class="favorites-grid" id="favoritesGrid"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-bottom">CineVerse — Proyecto inspirado en plataformas de streaming, con fines educativos. No afiliado a Netflix. Datos de películas y series proporcionados por TMDB.</p>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="trailerModal">
+  <button class="modal-close" onclick="closeTrailerModal()">&times;</button>
+  <div class="modal-video" id="trailerModalBody"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/favorites.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
