@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CineVerse — Películas y series sin límites</title>
+<meta name="description" content="CineVerse: descubre películas y series, arma tu lista y disfruta trailers en un solo lugar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+
+<nav class="navbar landing-navbar" id="navbar">
+  <div class="navbar-inner">
+    <div class="logo">CINEVERSE</div>
+    <a href="login.html" class="btn btn-primary">Iniciar sesión</a>
+  </div>
+</nav>
+
+<header class="hero-landing" id="heroLanding">
+  <div class="hero-landing-content">
+    <h1>Películas y series ilimitadas y mucho más</h1>
+    <p class="lead">Disfrútalas donde quieras. Cancela cuando quieras.</p>
+    <p>¿Listo para empezar? Ingresa tu correo para crear tu cuenta o reactivar tu membresía.</p>
+    <form class="email-form" id="emailForm">
+      <div class="row">
+        <input type="email" id="landingEmail" placeholder="Correo electrónico" required>
+        <button type="submit" class="btn btn-primary">Empezar <i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </form>
+  </div>
+</header>
+
+<div class="section-divider"></div>
+
+<section class="feature-section">
+  <div class="feature-grid">
+    <div class="feature-text">
+      <h2>Disfruta en tu TV</h2>
+      <p>Mira en Smart TVs, PlayStation, Xbox, Chromecast, Apple TV, reproductores de Blu-ray y más.</p>
+    </div>
+    <div class="feature-visual"><i class="fa-solid fa-tv"></i></div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<section class="feature-section">
+  <div class="feature-grid reverse">
+    <div class="feature-text">
+      <h2>Descarga tu lista para verla offline</h2>
+      <p>Guarda tus favoritos fácilmente y ten siempre algo para ver.</p>
+    </div>
+    <div class="feature-visual"><i class="fa-solid fa-download"></i></div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<section class="feature-section">
+  <div class="feature-grid">
+    <div class="feature-text">
+      <h2>Míralo en todas partes</h2>
+      <p>Explora un catálogo real conectado a TMDB: estrenos, clásicos, series y documentales en un solo lugar.</p>
+    </div>
+    <div class="feature-visual grid-icons">
+      <i class="fa-solid fa-mobile-screen"></i>
+      <i class="fa-solid fa-laptop"></i>
+      <i class="fa-solid fa-tablet-screen-button"></i>
+      <i class="fa-solid fa-gamepad"></i>
+      <i class="fa-solid fa-tv"></i>
+      <i class="fa-solid fa-globe"></i>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<section class="feature-section">
+  <div class="feature-grid reverse">
+    <div class="feature-text">
+      <h2>Crea perfiles para tus favoritos</h2>
+      <p>Arma tu propia lista, busca por título y filtra por género, año o calificación en segundos.</p>
+    </div>
+    <div class="feature-visual"><i class="fa-solid fa-heart"></i></div>
+  </div>
+</section>
+
+<section class="steps-section">
+  <h2>Empieza a ver en 3 simples pasos</h2>
+  <div class="steps-grid">
+    <div class="step-card">
+      <div class="step-num">1</div>
+      <h3>Crea tu cuenta</h3>
+      <p>Regístrate con tu nombre, correo y contraseña. Todo se guarda de forma local en tu navegador.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">2</div>
+      <h3>Explora el catálogo</h3>
+      <p>Busca, filtra por categoría y descubre tendencias con información real desde TMDB.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">3</div>
+      <h3>Disfruta trailers</h3>
+      <p>Mira el tráiler oficial de YouTube de cualquier título y agrégalo a tu lista.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq-section">
+  <h2>Preguntas frecuentes</h2>
+  <div class="faq-list" id="faqList">
+    <div class="faq-item">
+      <button class="faq-question">¿Qué es CineVerse? <i class="fa-solid fa-plus"></i></button>
+      <div class="faq-answer"><p>Es un proyecto inspirado en las plataformas de streaming, hecho con HTML, CSS y JavaScript puro, que consume la API de TMDB para mostrar catálogo real de películas y series.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">¿Cuánto cuesta? <i class="fa-solid fa-plus"></i></button>
+      <div class="faq-answer"><p>Nada. Es un proyecto educativo de código abierto sin pagos ni suscripciones reales.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">¿Dónde se guardan mis datos? <i class="fa-solid fa-plus"></i></button>
+      <div class="faq-answer"><p>Tu cuenta y tu lista de favoritos se guardan únicamente en el LocalStorage de tu navegador, en tu propio dispositivo.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">¿Necesito una API Key? <i class="fa-solid fa-plus"></i></button>
+      <div class="faq-answer"><p>Sí, es gratuita. Regístrate en themoviedb.org, genera tu clave y pégala en el archivo js/config.js.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <p>¿Listo para ver? Ingresa tu correo para crear tu cuenta.</p>
+  <form class="email-form" id="emailForm2">
+    <div class="row">
+      <input type="email" id="landingEmail2" placeholder="Correo electrónico" required>
+      <button type="submit" class="btn btn-primary">Empezar <i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </form>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <h4>Ayuda</h4>
+        <a href="#">Preguntas frecuentes</a>
+        <a href="#">Centro de ayuda</a>
+        <a href="#">Contáctanos</a>
+      </div>
+      <div>
+        <h4>Cuenta</h4>
+        <a href="login.html">Iniciar sesión</a>
+        <a href="login.html">Crear cuenta</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="#">Términos de uso</a>
+        <a href="#">Privacidad</a>
+      </div>
+      <div>
+        <h4>CineVerse</h4>
+        <a href="#">Proyecto educativo</a>
+        <a href="#">Datos por TMDB</a>
+      </div>
+    </div>
+    <p class="footer-bottom">CineVerse — Proyecto inspirado en plataformas de streaming, con fines educativos. No afiliado a Netflix. Datos de películas y series proporcionados por TMDB.</p>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/landing.js"></script>
+</body>
+</html>

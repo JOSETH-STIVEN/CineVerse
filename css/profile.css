@@ -1,0 +1,25 @@
+/* ===== Mi cuenta / Perfil ===== */
+.profile-main { padding: calc(var(--nav-height) + 2.5rem) 0 3rem; min-height: 100vh; }
+.profile-container { max-width: 640px; }
+.profile-title { font-size: 1.9rem; font-weight: 800; margin-bottom: 1.6rem; }
+
+.profile-card { background: var(--bg-elevated); border-radius: 8px; padding: 2rem; margin-bottom: 1.6rem; }
+.profile-section-title { font-size: 1.2rem; font-weight: 700; margin-bottom: 1.2rem; }
+
+.profile-photo-wrap { display: flex; align-items: center; gap: 1.4rem; margin-bottom: 2rem; flex-wrap: wrap; }
+.profile-photo {
+  width: 110px; height: 110px; border-radius: 12px; background: var(--red);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2.6rem; font-weight: 700; overflow: hidden; flex-shrink: 0;
+}
+.profile-photo img { width: 100%; height: 100%; object-fit: cover; }
+.profile-photo-actions { display: flex; flex-direction: column; gap: 0.6rem; }
+
+.field-label { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.4rem; }
+.profile-success { color: #46d369; font-size: 0.9rem; display: none; }
+.profile-success.show { display: block; }
+
+@media (max-width: 480px) {
+  .profile-photo-wrap { justify-content: center; text-align: center; }
+  .profile-photo-actions { flex-direction: row; }
+}

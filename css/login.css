@@ -1,0 +1,41 @@
+/* ===== Login / Registro ===== */
+.login-body {
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.85) 100%),
+    linear-gradient(115deg, #2a0505 0%, #000 65%);
+  display: flex;
+  flex-direction: column;
+}
+.login-header { padding: 1.5rem 4%; }
+.login-main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 2rem 1rem; }
+
+.auth-card {
+  background: rgba(0,0,0,0.75);
+  border-radius: 8px;
+  padding: 2.6rem;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: var(--shadow);
+}
+.auth-card h1 { font-size: 1.9rem; margin-bottom: 1.6rem; }
+.auth-form { display: flex; flex-direction: column; gap: 1rem; }
+.form-group { display: flex; flex-direction: column; }
+.form-group input {
+  background: var(--bg-input);
+  border: 1px solid #555;
+  border-radius: 4px;
+  padding: 0.95rem 1rem;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color var(--transition);
+}
+.form-group input:focus { border-color: #fff; background: #454545; }
+.auth-error { background: #e87c03; color: #000; padding: 0.8rem 1rem; border-radius: 4px; font-size: 0.9rem; display: none; }
+.auth-error.show { display: block; }
+.auth-submit { margin-top: 0.6rem; padding: 0.95rem; font-size: 1.05rem; }
+.auth-help { color: var(--text-muted); font-size: 0.95rem; margin-top: 1.3rem; }
+.auth-help button, .auth-toggle { color: #fff; font-weight: 600; }
+.auth-help button:hover, .auth-toggle:hover { text-decoration: underline; }
+.auth-hint { font-size: 0.8rem; color: var(--text-muted); margin-top: 1.2rem; line-height: 1.5; border-top: 1px solid var(--border); padding-top: 1rem; }
